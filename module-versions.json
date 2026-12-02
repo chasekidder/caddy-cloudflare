@@ -1,35 +1,35 @@
 {
-  "last_checked": "2026-12-01T14:01:43.197504+00:00",
+  "last_checked": "2026-12-02T19:55:13.319005+00:00",
   "modules": {
     "github.com/caddy-dns/cloudflare": {
       "repo": "caddy-dns/cloudflare",
       "last_commit_sha": "a8737d095ad5a48ca031cea6ab704057dbc2d250",
-      "last_checked": "2026-12-01T14:01:40.695721+00:00"
+      "last_checked": "2026-12-02T19:55:11.784420+00:00"
     },
     "github.com/WeidiDeng/caddy-cloudflare-ip": {
       "repo": "WeidiDeng/caddy-cloudflare-ip",
       "last_commit_sha": "f53b62aa13cb7ad79c8b47aacc3f2f03989b67e5",
-      "last_checked": "2026-12-01T14:01:41.053493+00:00"
+      "last_checked": "2026-12-02T19:55:12.082064+00:00"
     },
     "github.com/fvbommel/caddy-combine-ip-ranges": {
       "repo": "fvbommel/caddy-combine-ip-ranges",
       "last_commit_sha": "5624d08f5f9e788816bdd877b7c81280c69b434e",
-      "last_checked": "2026-12-01T14:01:41.411628+00:00"
+      "last_checked": "2026-12-02T19:55:12.381876+00:00"
     },
     "github.com/mholt/caddy-ratelimit": {
       "repo": "mholt/caddy-ratelimit",
       "last_commit_sha": "5625512f24f6f59d6f64fb3aafe5eecff0b286db",
-      "last_checked": "2026-12-01T14:01:41.928075+00:00"
+      "last_checked": "2026-12-02T19:55:12.651442+00:00"
     },
     "github.com/lucaslorentz/caddy-docker-proxy/v2": {
       "repo": "lucaslorentz/caddy-docker-proxy",
       "last_commit_sha": "c78444b2b09afc9393b06922b1a6231b407cdeb7",
-      "last_checked": "2026-12-01T14:01:42.282831+00:00"
+      "last_checked": "2026-12-02T19:55:12.988690+00:00"
     },
     "github.com/mholt/caddy-l4": {
       "repo": "mholt/caddy-l4",
-      "last_commit_sha": "1353123db5e20715b645f93874218821b42630a9",
-      "last_checked": "2026-12-01T14:01:43.197485+00:00"
+      "last_commit_sha": "43be9fd9ad2d5f617b88b37cd2d3c0b58f9e7900",
+      "last_checked": "2026-12-02T19:55:13.318972+00:00"
     }
   }
 }
